@@ -121,8 +121,6 @@ final GoRouter appRouter = GoRouter(
                     key: tabbedRootScreenKey,
                     children: children,
                   );
-                  // NOTE: To use a PageView version of TabbedRootScreen,
-                  // replace TabbedRootScreen above with PagedRootScreen.
                 },
                 // This bottom tab uses a nested shell, wrapping sub routes in a
                 // top TabBar.
